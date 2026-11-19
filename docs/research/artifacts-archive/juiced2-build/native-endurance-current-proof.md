@@ -1,0 +1,9 @@
+# Current native endurance input proof
+
+`rome-drift-1m-host-latest-controls.json` contains5026 input ticks, including181 ignored countdown ticks, generated with the measured donor underside and curvature-bounded source Bézier query mesh. Steering is quantized through the exact float32 host inverse/forward deadzone mapping BEFORE every authoritative advance. Recorded raw joystick axes are the replay inputs; handbrake is strictly0/1 (button2).
+
+The native1M event `native_c8c48fc7_035` banks1,005,008 points at80.75277seconds, with0 unsupported frames and a12,000 reward. Initial league3 is an explicit fixture precondition, not a full prior-career playthrough. `rome-drift-1m-host-latest-evidence.json` contains linked hashes, first_active_tick181, active tick count, initial save/snapshot and handling setup. Native viewport replay remains a separate integration check.
+
+An independent full-production-content replay uses that same recording for both native500k and1M events. Both bank1,005,008 and win, paying10,000/12,000 respectively. The native rules allow continuing past the target before banking. `rome-drift-{500k,1m}-current-replay-*` contains separate initial league2/3 saves, initial snapshots and final saves/snapshots. Reproduce with `cargo run -p oversteer-core --example drift_replay`.
+
+The core fixture `recorded_binary_controls_complete_native_endurance_targets_and_persist_rewards` checks legal input range, binary handbrake, continuous wheel support, wins, rewards, native goal completion and save/reload persistence, without calling the predictive controller. The complete current core suite passes68 tests with0 failed and0 ignored, including all33 native routes and all30 donors on a native circuit. These are gameplay/reconstruction checks, not hidden-model bit parity or complete career playthrough evidence.
